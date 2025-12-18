@@ -1,0 +1,84 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    background-color: #e0e0e0;
+}
+.header{
+  padding: 20px;
+  background-color: #5A639C;
+  color: white;
+}
+.notes-container{
+  margin-top: 8vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.notes-form {
+  position: relative;
+  width: 400px;
+}
+
+.notes-form textarea {
+  width: 100%;
+  height: 100px;
+  resize: none;
+  flex-wrap: wrap;
+  background-color: #cacaca;
+  border:1px solid #8887c0;
+  outline: none;
+  padding: 12px 50px 12px 12px; /* space for button */
+  border-radius: 12px;
+}
+
+.notes-form button {
+  position: absolute;
+  right: 15px;
+  bottom: -20px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #7776B3;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.list-container{
+  width: 95%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  margin: 50px auto;
+  gap: 40px;
+}
+
+.list-item{
+  width: 220px;
+  min-height: 100px;             
+  padding: 10px;
+  background-color: #7e64ac;
+  color: #fff;
+  border-radius: 10px;
+  border:1px solid #9a9aff;
+  position: relative;
+}
+
+
+.list-item > button{
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  background-color: #ffffff;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  border:none;
+}
+
+.list-item >button:hover{
+  background-color: red;
+}
